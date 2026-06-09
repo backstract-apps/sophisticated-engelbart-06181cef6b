@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-6d16d6c57a0444dfa38f306d828a2c0f-deployment-d3ea43de-fb92-45a0-b435-8992ee002f9c
+  namespace: apps-release
+data:
+    AUTH_P_EXISTING_DB: "True"
+    AUTH_P_TABLE_NAME: "mayson_platform_auth"
+    AUTH_P_TABLE_OPTION: "email"
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "ZLbDLcPuv1H3xaMtyzG4jFoa_BszfEYvzt_CPW-YJO4="
+    AUTH_P_TOKEN_EXPIRY: "0"
+    AUTH_P_ENABLED_METHODS: "PASS,MAGIC_EMAIL_SMTP"
+    CFG_EMAIL_OPTION: "custom"
+    CFG_EMAIL_PROVIDER: "smtp"
+    CFG_EMAIL_SMTP_SERVER: "key_296b424778c14dfb821f896ee57ed96e"
+    CFG_EMAIL_SMTP_PORT: "key_296b424778c14dfb821f896ee57ed96e"
+    CFG_EMAIL_SMTP_EMAIL: "key_429334a3036b4ac9b31705276fa491f4"
+    CFG_EMAIL_SMTP_PASS: "key_429334a3036b4ac9b31705276fa491f4"
+    CFG_EMAIL_SMTP_FROM: "ranapavitar14@gmail.com"

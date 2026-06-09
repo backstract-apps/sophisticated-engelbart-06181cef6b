@@ -1,0 +1,24 @@
+kind: HTTPScaledObject
+apiVersion: http.keda.sh/v1alpha1
+metadata:
+  name: sophisticated-engelbart-06181cef6b-scaler
+  namespace: apps-release
+spec:
+  hosts:
+    - cc1fbde45ead-in-south-01.mayson.dev
+  pathPrefixes:
+    - /us-east-2-backstractelb-183cd7-coll-6d16d6c57a0444dfa38f306d828a2c0f/ # e.g. /infallible-naveen-... sophisticated-engelbart-06181cef6b/
+  scaleTargetRef:
+    name: sophisticated-engelbart-06181cef6b-depl
+    kind: Deployment
+    apiVersion: apps/v1
+    service: sophisticated-engelbart-06181cef6b-srv # e.g. coll-8a2a...-srv
+    port: 80
+  replicas:
+    min: 0
+    max: 10
+  scaledownPeriod: 1800 #inseconds
+  scalingMetric:
+    requestRate:
+      targetValue: 100
+      window: 1m
